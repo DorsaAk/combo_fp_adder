@@ -29,3 +29,12 @@ The below figure from *Computer Organization and Design by D. A. Patterson and J
    <br>
    <sub>Figure 2 — Workflow for Floating Point Addition</sub>
 </p>
+
+## Tech Stack
+
+| Layer          | Tool / Device       |
+|----------------|---------------------|
+| Main Code      | Verilog             |
+| Testbench      | SystemVerilog       |
+| Verification   | ModelSim            |
+| Implementation | Zynq-7010 SoC       |
